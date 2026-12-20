@@ -1,3 +1,0 @@
-/home/asr/code_sandbox/CMakeFiles/cs.dir
-/home/asr/code_sandbox/CMakeFiles/edit_cache.dir
-/home/asr/code_sandbox/CMakeFiles/rebuild_cache.dir
