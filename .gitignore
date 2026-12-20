@@ -5,3 +5,5 @@ Makefile
 /CmakeFiles/
 *.o
 *.out
+child
+cs
